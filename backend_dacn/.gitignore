@@ -1,0 +1,45 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# Environment (giữ lại file mẫu)
+.env
+.env.*
+!.env.example
+
+# Database cục bộ (nếu dùng SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Backup tạo thủ công
+backups/
+*.bak
+*.bak_*
+*.bak.*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Storage data: bỏ qua toàn bộ nội dung sinh ra khi chạy
+storage/*/*
+
+# Giữ lại cấu trúc thư mục storage
+!storage/*/.gitkeep

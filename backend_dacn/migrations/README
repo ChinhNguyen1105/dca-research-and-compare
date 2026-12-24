@@ -1,0 +1,12 @@
+Database migrations are managed with Alembic.
+
+Configure DATABASE_URL in the environment, then run:
+
+    alembic upgrade head
+
+To roll back the most recent revision:
+
+    alembic downgrade -1
+
+The latest revision, k100_experiment_tracking, adds per-initialization results,
+experiment status transitions, and execution logs.
